@@ -1,0 +1,19 @@
+Searching for "to" in the file ".txt"
+Application error :No such file or directory (os error 2)
+Searching for "to" in the file ".txt"
+Application error :No such file or directory (os error 2)
+Searching for "to" in the file ".txt"
+Application error :No such file or directory (os error 2)
+Searching for "to" in the file ".txt"
+Application error :No such file or directory (os error 2)
+Searching for "to" in the file ".txt"
+Searching for "to" in the file ".txt"
+Searching for "to" in the file "poem.txt"
+Are you nobody, too?
+How dreary to be somebody!
+Searching for "to" in the file "poem.txt"
+Are you nobody, too?
+How dreary to be somebody!
+Searching for "to" in the file "poem.txt"
+Are you nobody, too?
+How dreary to be somebody!
